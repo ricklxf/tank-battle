@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Player
+  - Enemy
+  - Bullet
+  - Wall
+  - BrickWall
+  - Base
+  - PowerUp
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  -
+  - Water
+  - UI
+  -
+  -
+  - Player
+  - Enemy
+  - Bullet
+  - Wall
+  - PowerUp
+  m_SortingLayers:
+  - name: Background
+    uniqueID: 637511958
+    locked: 0
+  - name: Map
+    uniqueID: 1073574468
+    locked: 0
+  - name: Units
+    uniqueID: 1997977034
+    locked: 0
+  - name: UI
+    uniqueID: 1098053025
+    locked: 0
